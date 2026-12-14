@@ -68,7 +68,7 @@ win:
 
 # macOS specific opts
 MACOS_ARCHS			= -arch x86_64 -arch arm64
-MACOS_LINKED_LIBS 	= -framework CoreVideo -framework IOKit -framework Cocoa -framework GLUT -framework OpenGL
+MACOS_LINKED_LIBS 	= -framework CoreVideo -framework IOKit -framework Cocoa
 MACOS_RAYLIB_LINKED = libraylib_macosx_uni.a
 
 osx:
